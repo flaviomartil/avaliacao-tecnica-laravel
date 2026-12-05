@@ -1,38 +1,38 @@
-# Revisão Técnica Laravel
+# Laravel Technical Assessment
 
-## Cenário
-Um professor está fazendo o lançamento de uma plataforma de cursos online. Nesta plataforma, queremos permitir que os alunos se inscrevam nos cursos através do painel de administração.
+## Scenario
+A teacher is launching an online course platform. On this platform, we want to allow students to enroll in courses through the administration panel.
 
-## Requisitos
+## Requirements
 
--   Um aluno pode ser matriculado em mais de um curso
--   O administrador do sistema que realizará as matrículas.  
--   A consulta pelo nome e pelo e-mail é requisito funcional
--   Não é necessário desenvolver autenticação
--   Não é necessário desenvolver o front-end.
--   Criar containers em Docker
+- A student can be enrolled in more than one course
+- The system administrator performs the enrollments
+- Searching by name and by email is a functional requirement
+- Authentication is not required
+- Frontend development is not required
+- Create Docker containers
 
-### CRUD de Cursos
+### Courses CRUD
 
-Criar um gerenciamento aonde seja possível Criar, Listar, Editar e Visualizar uma área de curso (Matemática, Química, Física, por exemplo).
+Build management endpoints/pages where it is possible to Create, List, Edit, and View a course subject (e.g., Mathematics, Chemistry, Physics).
 
-- Atributos de um Curso:
--   título (obrigatório)
--   descrição
+Course attributes:
+- `title` (required)
+- `description`
 
-### CRUD de Alunos
+### Students CRUD
 
-Criar um gerenciamento aonde seja possível Criar, Listar, Editar e Visualizar um Aluno.
+Build management endpoints/pages where it is possible to Create, List, Edit, and View a student.
 
-Atributos de um Aluno:
--   nome (obrigatório)
--   email (obrigatório)
--   data de nascimento
+Student attributes:
+- `name` (required)
+- `email` (required)
+- `birth_date`
 
-### CRUD de Matrículas
-Criar um gerenciamento aonde seja possível Criar, Listar, Editar e Visualizar uma matrícula.
+### Enrollments CRUD
 
+Build management endpoints/pages where it is possible to Create, List, Edit, and View an enrollment.
 
-Boa teste!
+Good luck!
 
 ![giphy](https://user-images.githubusercontent.com/10448568/167983319-5d6cca67-7a29-4403-8d56-e5015aa89f20.gif)
